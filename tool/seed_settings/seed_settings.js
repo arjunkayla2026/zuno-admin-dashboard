@@ -33,7 +33,7 @@ const DEFAULTS = {
   appVersion: {
     android: platformVersion(),
     ios: platformVersion(),
-    updateMessage: 'A new version of Zuno is available. Update to continue.',
+    updateMessage: 'A new version of Yello is available. Update to continue.',
   },
 };
 

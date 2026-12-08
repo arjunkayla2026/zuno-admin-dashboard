@@ -9,13 +9,12 @@ class LoginBrandHeader extends StatelessWidget {
   const LoginBrandHeader({super.key});
 
   static const double _logoSize = 52;
-  static const double _logoIconSize = 26;
 
   @override
   Widget build(BuildContext context) {
     return Row(
       children: [
-        const AppBrandLogo(size: _logoSize, iconSize: _logoIconSize),
+        const AppBrandLogo(size: _logoSize),
         const SizedBox(width: AppUtils.spacingMd),
         Expanded(
           child: Column(

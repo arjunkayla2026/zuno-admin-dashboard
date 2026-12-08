@@ -1,5 +1,8 @@
 abstract final class AppImages {
   static const String _icons = 'assets/icons';
+  static const String _logo = 'assets/logo';
+
+  static const String logo = '$_logo/yello_logo.png';
 
   static const String dashboardIcon = '$_icons/dashboard_icon.svg';
   static const String userManagementIcon = '$_icons/user_management_icon.svg';

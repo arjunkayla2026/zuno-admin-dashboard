@@ -57,3 +57,11 @@ app.*.map.json
 node_modules/
 *service-account*.json
 *firebase-adminsdk*.json
+
+# Firebase Admin tooling and credentials
+node_modules/
+*service-account*.json
+*firebase-adminsdk*.json
+
+# FVM Version Cache
+.fvm/

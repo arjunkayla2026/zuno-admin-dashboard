@@ -7,6 +7,12 @@
           "configurations": {
             "web": "1:170664774467:web:90ea5d4166c2cdd3787df6"
           }
+        },
+        "lib/core/app_environment/config/firebase_options_prod.dart": {
+          "projectId": "yello-production1",
+          "configurations": {
+            "web": "1:755041460898:web:556eac819817bf511b6dfb"
+          }
         }
       }
     }

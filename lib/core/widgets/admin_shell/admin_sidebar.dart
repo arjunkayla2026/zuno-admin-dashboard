@@ -40,7 +40,6 @@ class AdminSidebar extends StatefulWidget {
 class _AdminSidebarState extends State<AdminSidebar>
     with SingleTickerProviderStateMixin {
   static const double _logoSize = 42;
-  static const double _logoIconSize = 22;
   static const double _tileGap = 3;
   static const double _horizontalInset = 16;
   static const double _brandInset = 26;
@@ -178,7 +177,7 @@ class _AdminSidebarState extends State<AdminSidebar>
               ),
               child: Row(
                 children: [
-                  const AppBrandLogo(size: _logoSize, iconSize: _logoIconSize),
+                  const AppBrandLogo(size: _logoSize),
                   const SizedBox(width: AppUtils.spacingMd),
                   Expanded(
                     child: Column(

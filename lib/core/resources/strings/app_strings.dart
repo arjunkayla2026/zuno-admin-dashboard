@@ -1,5 +1,5 @@
 abstract final class AppStrings {
-  static const String appName = 'Zuno';
+  static const String appName = 'Yello';
   static const String adminPanel = 'Admin Panel';
 
   static const String loginHeadingLead = 'Run calls, hosts and\n';

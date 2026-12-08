@@ -10,14 +10,25 @@ class AppTextSelectionScope extends StatefulWidget {
 }
 
 class _AppTextSelectionScopeState extends State<AppTextSelectionScope> {
+  final FocusNode _focusNode = FocusNode(
+    debugLabel: 'AppTextSelectionScope',
+    skipTraversal: true,
+  );
+
   late final OverlayEntry _entry = OverlayEntry(
-    builder: (_) => SelectionArea(child: widget.child),
+    builder: (_) => SelectionArea(focusNode: _focusNode, child: widget.child),
   );
 
   @override
   void didUpdateWidget(covariant AppTextSelectionScope oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.child != widget.child) _entry.markNeedsBuild();
+  }
+
+  @override
+  void dispose() {
+    _focusNode.dispose();
+    super.dispose();
   }
 
   @override

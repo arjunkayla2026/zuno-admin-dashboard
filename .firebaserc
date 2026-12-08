@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "suno-staging-aaa4d"
+    "default": "suno-staging-aaa4d",
+    "staging": "suno-staging-aaa4d",
+    "production": "yello-production1"
   }
 }
